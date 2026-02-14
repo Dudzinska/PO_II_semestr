@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="PizzaOrderGui">
+  <grid id="27dc6" binding="mainPanel" layout-manager="GridLayoutManager" row-count="9" column-count="4" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+    <margin top="0" left="0" bottom="0" right="0"/>
+    <constraints>
+      <xy x="20" y="17" width="454" height="414"/>
+    </constraints>
+    <properties/>
+    <border type="none"/>
+    <children>
+      <component id="e098a" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="4" vsize-policy="0" hsize-policy="0" anchor="1" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="Arial" size="18" style="1"/>
+          <horizontalAlignment value="2"/>
+          <text value="ZAMÓWIENIE PIZZY"/>
+        </properties>
+      </component>
+      <component id="d9869" class="javax.swing.JLabel" binding="pinLabel1">
+        <constraints>
+          <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="PIN płatności:"/>
+        </properties>
+      </component>
+      <component id="beede" class="javax.swing.JPasswordField" binding="passwordField1" default-binding="true">
+        <constraints>
+          <grid row="1" column="1" row-span="1" col-span="3" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties>
+          <columns value="15"/>
+        </properties>
+      </component>
+      <component id="489b9" class="javax.swing.JLabel" binding="pizzaLabel">
+        <constraints>
+          <grid row="3" column="0" row-span="2" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Rodzaj pizzy:"/>
+        </properties>
+      </component>
+      <component id="745c6" class="javax.swing.JComboBox" binding="comboBox1" default-binding="true">
+        <constraints>
+          <grid row="3" column="1" row-span="1" col-span="3" vsize-policy="0" hsize-policy="2" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <model>
+            <item value="Margherita, "/>
+            <item value="Pepperoni, "/>
+            <item value="Hawajska,"/>
+            <item value="Wegetariańska,"/>
+            <item value="Capricciosa"/>
+          </model>
+        </properties>
+      </component>
+      <component id="97e36" class="javax.swing.JRadioButton" binding="MałaButton">
+        <constraints>
+          <grid row="4" column="1" row-span="2" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Mała"/>
+        </properties>
+      </component>
+      <component id="723a0" class="javax.swing.JRadioButton" binding="średniaRadioButton" default-binding="true">
+        <constraints>
+          <grid row="4" column="2" row-span="2" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+            <preferred-size width="137" height="25"/>
+          </grid>
+        </constraints>
+        <properties>
+          <text value="Średnia"/>
+        </properties>
+      </component>
+      <component id="801e7" class="javax.swing.JRadioButton" binding="dużaRadioButton" default-binding="true">
+        <constraints>
+          <grid row="4" column="3" row-span="2" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Duża"/>
+        </properties>
+      </component>
+      <grid id="5bd86" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="1">
+        <constraints>
+          <grid row="6" column="0" row-span="1" col-span="4" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="db2e7" class="javax.swing.JButton" binding="złóżZamówienieButton" default-binding="true">
+            <constraints/>
+            <properties>
+              <horizontalAlignment value="0"/>
+              <horizontalTextPosition value="2"/>
+              <text value="Złóż zamówienie"/>
+            </properties>
+          </component>
+          <component id="214b9" class="javax.swing.JButton" binding="wyczyśćButton" default-binding="true">
+            <constraints/>
+            <properties>
+              <horizontalTextPosition value="4"/>
+              <text value="Wyczyść"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <scrollpane id="cfd5e">
+        <constraints>
+          <grid row="7" column="0" row-span="1" col-span="4" vsize-policy="7" hsize-policy="7" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="816d3" class="javax.swing.JTextArea" binding="textArea1" default-binding="true">
+            <constraints/>
+            <properties>
+              <columns value="40"/>
+              <editable value="false"/>
+              <rows value="6"/>
+            </properties>
+          </component>
+        </children>
+      </scrollpane>
+      <component id="fbaee" class="javax.swing.JLabel" binding="statusLabel">
+        <constraints>
+          <grid row="8" column="0" row-span="1" col-span="4" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Gotowy do zamówienia"/>
+        </properties>
+      </component>
+      <component id="319df" class="javax.swing.JLabel" binding="pinLabel2">
+        <constraints>
+          <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Potwierdź PIN:"/>
+        </properties>
+      </component>
+      <component id="40c17" class="javax.swing.JTextField" binding="textField1" default-binding="true">
+        <constraints>
+          <grid row="2" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="0" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties/>
+      </component>
+      <component id="d8b2e" class="javax.swing.JLabel" binding="sizeLabel">
+        <constraints>
+          <grid row="5" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Rozmiar:"/>
+        </properties>
+      </component>
+    </children>
+  </grid>
+</form>
